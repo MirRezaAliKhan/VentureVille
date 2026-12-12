@@ -1,0 +1,16 @@
+category,group,cost_basis,cash_or_economic,source_type,last_updated
+Ingredients,Direct,per_unit,cash,accounting_taxonomy,2026-11-28
+Materials,Direct,per_unit,cash,accounting_taxonomy,2026-11-28
+Product,Direct,per_unit,cash,accounting_taxonomy,2026-11-28
+Manufacturing,Direct,per_unit,cash,accounting_taxonomy,2026-11-28
+Packaging,Direct,per_unit,cash,accounting_taxonomy,2026-11-28
+Delivery,Selling,per_order,cash,accounting_taxonomy,2026-11-28
+Platform commission,Selling,percentage,cash,accounting_taxonomy,2026-11-28
+Payment fees,Selling,percentage,cash,accounting_taxonomy,2026-11-28
+Customer acquisition,Selling,per_unit,cash,accounting_taxonomy,2026-11-28
+Returns & replacements,Hidden Operational,per_unit,cash,accounting_taxonomy,2026-11-28
+Wastage,Hidden Operational,per_unit,cash,accounting_taxonomy,2026-11-28
+Founder time,Hidden Operational,per_unit,economic,accounting_taxonomy,2026-11-28
+Software & utilities,Hidden Operational,monthly,cash,accounting_taxonomy,2026-11-28
+Rent & overhead,Fixed & Startup,monthly,cash,accounting_taxonomy,2026-11-28
+Equipment & licences,Fixed & Startup,startup,cash,accounting_taxonomy,2026-11-28

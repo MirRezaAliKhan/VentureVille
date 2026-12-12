@@ -1,0 +1,8 @@
+risk,variable,shock_type,change,source_type,last_updated
+Ingredient / material cost increase,material_cost,relative,0.2,deterministic_stress_test,2026-11-28
+Customer acquisition cost increase,customer_acquisition_cost,relative,0.3,deterministic_stress_test,2026-11-28
+Selling price decrease,selling_price,relative,-0.1,deterministic_stress_test,2026-11-28
+Monthly demand decrease,expected_demand,relative,-0.25,deterministic_stress_test,2026-11-28
+Return rate increase,return_rate,absolute_pp,0.05,deterministic_stress_test,2026-11-28
+Delivery charge increase,delivery_cost,relative,0.3,deterministic_stress_test,2026-11-28
+Wastage allowance increase,wastage_cost,per_unit_inr,5.0,deterministic_stress_test,2026-11-28

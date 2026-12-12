@@ -1,0 +1,232 @@
+{
+  "retrieved_at": "2026-11-28T22:16:17+00:00",
+  "generator": "backend/scripts/fetch_external_datasets.py",
+  "datasets": [
+    {
+      "name": "World Bank World Development Indicators and Doing Business / Enterprise Surveys series",
+      "publisher": "The World Bank",
+      "homepage": "https://data.worldbank.org/",
+      "licence": "CC BY 4.0 (World Bank Open Data terms of use)",
+      "countries": [
+        "IND",
+        "WLD",
+        "LMC"
+      ],
+      "years": "2000-2026",
+      "tidy_file": "worldbank_indicators.csv",
+      "tidy_rows": 485,
+      "tidy_sha256": "c59b1123513c86c8da10b7f7d71eb5307fff2b9dbb406309bf6065ababaa0720",
+      "raw_files": [
+        {
+          "indicator": "FP.CPI.TOTL.ZG",
+          "wb_source_id": 2,
+          "used_for": "Supplier price drift in the planner and game",
+          "url": "https://api.worldbank.org/v2/country/IND;WLD;LMC/indicator/FP.CPI.TOTL.ZG?format=json&per_page=1000&date=2000:2026&source=2",
+          "file": "raw/worldbank_FP_CPI_TOTL_ZG.json",
+          "sha256": "64e6d982c3496e6e749e4400b2f07a4f0aba69449c949b92db6d0d0de98d7a9f",
+          "source_last_updated": "2026-11-11",
+          "observations": 78,
+          "status": "ok"
+        },
+        {
+          "indicator": "FR.INR.LEND",
+          "wb_source_id": 2,
+          "used_for": "Interest charged on game bank loans",
+          "url": "https://api.worldbank.org/v2/country/IND;WLD;LMC/indicator/FR.INR.LEND?format=json&per_page=1000&date=2000:2026&source=2",
+          "file": "raw/worldbank_FR_INR_LEND.json",
+          "sha256": "0034e36351527768646a12211e3caaddb1d7b8700fb993b3fde25d094f2c8bdd",
+          "source_last_updated": "2026-11-11",
+          "observations": 23,
+          "status": "ok"
+        },
+        {
+          "indicator": "FR.INR.RINR",
+          "wb_source_id": 2,
+          "used_for": "Real cost of borrowing after inflation",
+          "url": "https://api.worldbank.org/v2/country/IND;WLD;LMC/indicator/FR.INR.RINR?format=json&per_page=1000&date=2000:2026&source=2",
+          "file": "raw/worldbank_FR_INR_RINR.json",
+          "sha256": "cb25590706f1bc9b213e2c288e1de45b135b95534ec9a91728feef94b203ede2",
+          "source_last_updated": "2026-11-11",
+          "observations": 23,
+          "status": "ok"
+        },
+        {
+          "indicator": "IC.BUS.NDNS.ZS",
+          "wb_source_id": 2,
+          "used_for": "How common new company registrations are",
+          "url": "https://api.worldbank.org/v2/country/IND;WLD;LMC/indicator/IC.BUS.NDNS.ZS?format=json&per_page=1000&date=2000:2026&source=2",
+          "file": "raw/worldbank_IC_BUS_NDNS_ZS.json",
+          "sha256": "af7f8c43452b59dc7975ca8278040c864239dab10276bbe8418be854b252026a",
+          "source_last_updated": "2026-11-11",
+          "observations": 55,
+          "status": "ok"
+        },
+        {
+          "indicator": "IC.BUS.NREG",
+          "wb_source_id": 2,
+          "used_for": "Number of new companies registered",
+          "url": "https://api.worldbank.org/v2/country/IND;WLD;LMC/indicator/IC.BUS.NREG?format=json&per_page=1000&date=2000:2026&source=2",
+          "file": "raw/worldbank_IC_BUS_NREG.json",
+          "sha256": "d8ef6c8b1285b45b83bf024788a75269360141d5235d39fbf4a1f2976938c686",
+          "source_last_updated": "2026-11-11",
+          "observations": 19,
+          "status": "ok"
+        },
+        {
+          "indicator": "NY.GNP.PCAP.CN",
+          "wb_source_id": 2,
+          "used_for": "Income per person in rupees, to convert cost shares",
+          "url": "https://api.worldbank.org/v2/country/IND;WLD;LMC/indicator/NY.GNP.PCAP.CN?format=json&per_page=1000&date=2000:2026&source=2",
+          "file": "raw/worldbank_NY_GNP_PCAP_CN.json",
+          "sha256": "c2287a52863f01a2aeca95423ee01f24b2f25b1aaf4ceb2cb0b6b8a778ee066f",
+          "source_last_updated": "2026-11-11",
+          "observations": 26,
+          "status": "ok"
+        },
+        {
+          "indicator": "SL.UEM.1524.ZS",
+          "wb_source_id": 2,
+          "used_for": "Youth unemployment, context for student founders",
+          "url": "https://api.worldbank.org/v2/country/IND;WLD;LMC/indicator/SL.UEM.1524.ZS?format=json&per_page=1000&date=2000:2026&source=2",
+          "file": "raw/worldbank_SL_UEM_1524_ZS.json",
+          "sha256": "580faaa03295d4e89be4d2379fc50f6c0c5cfab4f4af395a95b5478dd04f6297",
+          "source_last_updated": "2026-11-11",
+          "observations": 78,
+          "status": "ok"
+        },
+        {
+          "indicator": "NY.GDP.PCAP.KD.ZG",
+          "wb_source_id": 2,
+          "used_for": "Income growth, context for demand",
+          "url": "https://api.worldbank.org/v2/country/IND;WLD;LMC/indicator/NY.GDP.PCAP.KD.ZG?format=json&per_page=1000&date=2000:2026&source=2",
+          "file": "raw/worldbank_NY_GDP_PCAP_KD_ZG.json",
+          "sha256": "cf5d53b33c340ab4d8b17897c95b1fba7a23673790922676ceb01c626d0a621c",
+          "source_last_updated": "2026-11-11",
+          "observations": 78,
+          "status": "ok"
+        },
+        {
+          "indicator": "FS.AST.PRVT.GD.ZS",
+          "wb_source_id": 2,
+          "used_for": "How much bank credit reaches private businesses",
+          "url": "https://api.worldbank.org/v2/country/IND;WLD;LMC/indicator/FS.AST.PRVT.GD.ZS?format=json&per_page=1000&date=2000:2026&source=2",
+          "file": "raw/worldbank_FS_AST_PRVT_GD_ZS.json",
+          "sha256": "b237c2ba8764b5bbb6595087f4ddf286c779a18d77cbf8d2c12ac12e6b16295b",
+          "source_last_updated": "2026-11-11",
+          "observations": 77,
+          "status": "ok"
+        },
+        {
+          "indicator": "IC.REG.DURS.MA.DY",
+          "wb_source_id": 1,
+          "used_for": "Days needed to register a business",
+          "url": "https://api.worldbank.org/v2/country/IND;WLD;LMC/indicator/IC.REG.DURS.MA.DY?format=json&per_page=1000&date=2000:2026&source=1",
+          "file": "raw/worldbank_IC_REG_DURS_MA_DY.json",
+          "sha256": "bdc0e2db429403c55742c786959dd1558cd11ca416c13aaf88e45fc02ddf04bf",
+          "source_last_updated": "2021-08-18",
+          "observations": 7,
+          "status": "ok"
+        },
+        {
+          "indicator": "IC.REG.PROC.MA.NO",
+          "wb_source_id": 1,
+          "used_for": "Number of steps to register a business",
+          "url": "https://api.worldbank.org/v2/country/IND;WLD;LMC/indicator/IC.REG.PROC.MA.NO?format=json&per_page=1000&date=2000:2026&source=1",
+          "file": "raw/worldbank_IC_REG_PROC_MA_NO.json",
+          "sha256": "6614a3d718554791db31a8330db71de0c911cdeff891a21daba549d58614c5d8",
+          "source_last_updated": "2021-08-18",
+          "observations": 7,
+          "status": "ok"
+        },
+        {
+          "indicator": "IC.REG.COST.PC.MA.ZS",
+          "wb_source_id": 1,
+          "used_for": "Cost to register a business, as a share of income",
+          "url": "https://api.worldbank.org/v2/country/IND;WLD;LMC/indicator/IC.REG.COST.PC.MA.ZS?format=json&per_page=1000&date=2000:2026&source=1",
+          "file": "raw/worldbank_IC_REG_COST_PC_MA_ZS.json",
+          "sha256": "23919d2fddce31aa63a6893910b375e2a42497c2d2806a937b981dac99875993",
+          "source_last_updated": "2021-08-18",
+          "observations": 7,
+          "status": "ok"
+        },
+        {
+          "indicator": "IC.FRM.FIN.FIN10",
+          "wb_source_id": 13,
+          "used_for": "Collateral banks ask for, as a share of the loan",
+          "url": "https://api.worldbank.org/v2/country/IND;WLD;LMC/indicator/IC.FRM.FIN.FIN10?format=json&per_page=1000&date=2000:2026&source=13",
+          "file": "raw/worldbank_IC_FRM_FIN_FIN10.json",
+          "sha256": "eaed3b4cbb532cadfc4029fd13bdca52c66f136848691c7975bf0f7c393d999b",
+          "source_last_updated": "2022-03-25",
+          "observations": 1,
+          "status": "ok"
+        },
+        {
+          "indicator": "IC.FRM.FIN.FIN11",
+          "wb_source_id": 13,
+          "used_for": "Share of loans that need collateral",
+          "url": "https://api.worldbank.org/v2/country/IND;WLD;LMC/indicator/IC.FRM.FIN.FIN11?format=json&per_page=1000&date=2000:2026&source=13",
+          "file": "raw/worldbank_IC_FRM_FIN_FIN11.json",
+          "sha256": "e9649a84243a70d3c2a6dc35313625e835df216f98694ce9845b8b7cd2f63f17",
+          "source_last_updated": "2022-03-25",
+          "observations": 1,
+          "status": "ok"
+        },
+        {
+          "indicator": "IC.FRM.FIN.FIN13",
+          "wb_source_id": 13,
+          "used_for": "Firms that use banks for working capital",
+          "url": "https://api.worldbank.org/v2/country/IND;WLD;LMC/indicator/IC.FRM.FIN.FIN13?format=json&per_page=1000&date=2000:2026&source=13",
+          "file": "raw/worldbank_IC_FRM_FIN_FIN13.json",
+          "sha256": "9025fa781105143a6576e6c41b593611f27ad287c75e54c6dbfc04ac54e21cc6",
+          "source_last_updated": "2022-03-25",
+          "observations": 1,
+          "status": "ok"
+        },
+        {
+          "indicator": "IC.FRM.FIN.FIN14",
+          "wb_source_id": 13,
+          "used_for": "Firms with a bank loan or credit line",
+          "url": "https://api.worldbank.org/v2/country/IND;WLD;LMC/indicator/IC.FRM.FIN.FIN14?format=json&per_page=1000&date=2000:2026&source=13",
+          "file": "raw/worldbank_IC_FRM_FIN_FIN14.json",
+          "sha256": "6937ec3358056fea0f6aa8dfccc6cc70b3c1f26109ecba3ba9e21e5768e8119f",
+          "source_last_updated": "2022-03-25",
+          "observations": 1,
+          "status": "ok"
+        },
+        {
+          "indicator": "IC.FRM.FIN.FIN16",
+          "wb_source_id": 13,
+          "used_for": "Firms that call access to finance a major constraint",
+          "url": "https://api.worldbank.org/v2/country/IND;WLD;LMC/indicator/IC.FRM.FIN.FIN16?format=json&per_page=1000&date=2000:2026&source=13",
+          "file": "raw/worldbank_IC_FRM_FIN_FIN16.json",
+          "sha256": "5b53eb9cf7d5e0897ba11a03fa5bdf34fe2d5b6872e2444d646be3096e262898",
+          "source_last_updated": "2022-03-25",
+          "observations": 1,
+          "status": "ok"
+        },
+        {
+          "indicator": "IC.FRM.FIN.FIN21",
+          "wb_source_id": 13,
+          "used_for": "Firms whose last loan application was rejected",
+          "url": "https://api.worldbank.org/v2/country/IND;WLD;LMC/indicator/IC.FRM.FIN.FIN21?format=json&per_page=1000&date=2000:2026&source=13",
+          "file": "raw/worldbank_IC_FRM_FIN_FIN21.json",
+          "sha256": "99dd73cc316394595f7598fe61b3dcbf6459c6444c894e405b0daa68f1de9e86",
+          "source_last_updated": "2022-03-25",
+          "observations": 1,
+          "status": "ok"
+        },
+        {
+          "indicator": "IC.FRM.INFOR.INFOR1",
+          "wb_source_id": 13,
+          "used_for": "Firms competing against unregistered sellers",
+          "url": "https://api.worldbank.org/v2/country/IND;WLD;LMC/indicator/IC.FRM.INFOR.INFOR1?format=json&per_page=1000&date=2000:2026&source=13",
+          "file": "raw/worldbank_IC_FRM_INFOR_INFOR1.json",
+          "sha256": "a7f5d49d76986390bdd3e00297a180f2963cc257b47aedc90103e1a3aa02ecb6",
+          "source_last_updated": "2022-03-25",
+          "observations": 1,
+          "status": "ok"
+        }
+      ]
+    }
+  ]
+}

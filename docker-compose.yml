@@ -1,0 +1,38 @@
+services:
+  app:
+    build: .
+    image: firstrupee-ai:2.1.0
+    ports:
+      - "8000:8000"
+    environment:
+      ENVIRONMENT: production
+      AUTH_SECRET_KEY: ${AUTH_SECRET_KEY:?Set AUTH_SECRET_KEY in .env (python -c "import secrets; print(secrets.token_urlsafe(48))")}
+      DATABASE_URL: ${DATABASE_URL:-sqlite:////data/firstrupee.db}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:8000}
+      AI_PROVIDER: ${AI_PROVIDER:-local}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+    volumes:
+      - firstrupee-data:/data
+    restart: unless-stopped
+
+  # Optional: `docker compose --profile postgres up` and set
+  # DATABASE_URL=postgresql+psycopg://firstrupee:${POSTGRES_PASSWORD}@db:5432/firstrupee
+  db:
+    image: postgres:17-alpine
+    profiles: ["postgres"]
+    environment:
+      POSTGRES_USER: firstrupee
+      POSTGRES_DB: firstrupee
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes:
+      - firstrupee-pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U firstrupee"]
+      interval: 10s
+      retries: 5
+    restart: unless-stopped
+
+volumes:
+  firstrupee-data:
+  firstrupee-pg:

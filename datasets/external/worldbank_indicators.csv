@@ -1,0 +1,486 @@
+indicator_id,indicator_name,country_iso3,country_name,year,value,wb_source_id,used_for
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2000,4.0094359104519,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2001,3.77929312235637,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2002,4.29715203929561,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2003,3.80585899528852,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2004,3.76725173477517,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2005,4.24634362031923,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2006,5.79652337561633,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2007,6.37288135593231,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2008,8.34926704907574,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2009,10.8823529411764,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2010,11.9893899204244,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2011,8.9117933648336,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2012,9.47899691419792,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2013,10.0178784746104,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2014,6.66565671867899,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2015,4.90697344127249,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2016,4.94821634062134,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2017,3.32817337461304,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2018,3.93882646691642,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2019,3.72950573539123,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2020,6.62343677628529,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2021,5.13140747176363,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2022,6.69903414079857,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2023,5.64914318907925,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2024,4.9530355097366,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",IND,India,2025,2.39884954182294,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2000,3.43351657103988,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2001,3.83657262052543,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2002,2.90799688587762,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2003,3.02504526252236,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2004,3.51799903099595,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2005,4.10725070715931,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2006,4.26717463390264,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2007,4.81023704342911,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2008,8.94995335353387,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2009,2.86044855902674,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2010,3.32634463368642,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2011,4.80063594169405,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2012,3.72532666110646,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2013,2.61343402233815,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2014,2.39371597209796,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2015,1.43702380935654,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2016,1.59691227583204,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2017,2.25427651934812,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2018,2.4508342253648,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2019,2.21677593359908,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2020,1.91983527270792,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2021,3.4676759410803,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2022,8.00279982052121,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2023,5.73316283034957,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2024,3.01447576977999,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",WLD,World,2025,3.04141321556539,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2000,4.26603446790981,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2001,4.41977245881145,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2002,3.75017465778466,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2003,5.30238773219936,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2004,4.43738080101724,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2005,5.37887596361502,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2006,5.941702150993,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2007,6.93621470895785,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2008,10.7614182326826,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2009,4.41500374795223,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2010,4.85113088859311,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2011,6.4293968107234,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2012,6.05143662139966,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2013,5.600925022904,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2014,5.37028961008587,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2015,3.99737996694396,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2016,3.62321431764138,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2017,3.89251625363381,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2018,4.11520876014758,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2019,3.65226479445953,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2020,5.01151482614923,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2021,4.48223488727925,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2022,7.83226399397422,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2023,7.38281384280983,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2024,4.62473841057141,2,Supplier price drift in the planner and game
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",XN,Lower middle income,2025,3.55513663074987,2,Supplier price drift in the planner and game
+FR.INR.LEND,Lending interest rate (%),IND,India,2000,12.2916666666667,2,Interest charged on game bank loans
+FR.INR.LEND,Lending interest rate (%),IND,India,2001,12.0833333333333,2,Interest charged on game bank loans
+FR.INR.LEND,Lending interest rate (%),IND,India,2002,11.9166666666667,2,Interest charged on game bank loans
+FR.INR.LEND,Lending interest rate (%),IND,India,2003,11.4583333333333,2,Interest charged on game bank loans
+FR.INR.LEND,Lending interest rate (%),IND,India,2004,10.9166666666667,2,Interest charged on game bank loans
+FR.INR.LEND,Lending interest rate (%),IND,India,2005,10.75,2,Interest charged on game bank loans
+FR.INR.LEND,Lending interest rate (%),IND,India,2006,11.1875,2,Interest charged on game bank loans
+FR.INR.LEND,Lending interest rate (%),IND,India,2007,13.0208333333333,2,Interest charged on game bank loans
+FR.INR.LEND,Lending interest rate (%),IND,India,2008,13.3125,2,Interest charged on game bank loans
+FR.INR.LEND,Lending interest rate (%),IND,India,2009,12.1875,2,Interest charged on game bank loans
+FR.INR.LEND,Lending interest rate (%),IND,India,2010,8.33335,2,Interest charged on game bank loans
+FR.INR.LEND,Lending interest rate (%),IND,India,2011,10.1666666666667,2,Interest charged on game bank loans
+FR.INR.LEND,Lending interest rate (%),IND,India,2012,10.6041666666667,2,Interest charged on game bank loans
+FR.INR.LEND,Lending interest rate (%),IND,India,2013,10.2916666666667,2,Interest charged on game bank loans
+FR.INR.LEND,Lending interest rate (%),IND,India,2014,10.25,2,Interest charged on game bank loans
+FR.INR.LEND,Lending interest rate (%),IND,India,2015,10.0083333333333,2,Interest charged on game bank loans
+FR.INR.LEND,Lending interest rate (%),IND,India,2016,9.6725,2,Interest charged on game bank loans
+FR.INR.LEND,Lending interest rate (%),IND,India,2017,9.50833333333333,2,Interest charged on game bank loans
+FR.INR.LEND,Lending interest rate (%),IND,India,2018,9.45416666666667,2,Interest charged on game bank loans
+FR.INR.LEND,Lending interest rate (%),IND,India,2019,9.46625,2,Interest charged on game bank loans
+FR.INR.LEND,Lending interest rate (%),IND,India,2020,9.15,2,Interest charged on game bank loans
+FR.INR.LEND,Lending interest rate (%),IND,India,2021,8.69833333333333,2,Interest charged on game bank loans
+FR.INR.LEND,Lending interest rate (%),IND,India,2022,8.56714285714286,2,Interest charged on game bank loans
+FR.INR.RINR,Real interest rate (%),IND,India,2000,8.34261083169541,2,Real cost of borrowing after inflation
+FR.INR.RINR,Real interest rate (%),IND,India,2001,8.59144929472996,2,Real cost of borrowing after inflation
+FR.INR.RINR,Real interest rate (%),IND,India,2002,7.90717718905634,2,Real cost of borrowing after inflation
+FR.INR.RINR,Real interest rate (%),IND,India,2003,7.30788115992965,2,Real cost of borrowing after inflation
+FR.INR.RINR,Real interest rate (%),IND,India,2004,4.91012830439652,2,Real cost of borrowing after inflation
+FR.INR.RINR,Real interest rate (%),IND,India,2005,4.85514517170548,2,Real cost of borrowing after inflation
+FR.INR.RINR,Real interest rate (%),IND,India,2006,2.57060670308207,2,Real cost of borrowing after inflation
+FR.INR.RINR,Real interest rate (%),IND,India,2007,5.68184406266903,2,Real cost of borrowing after inflation
+FR.INR.RINR,Real interest rate (%),IND,India,2008,3.77175624993679,2,Real cost of borrowing after inflation
+FR.INR.RINR,Real interest rate (%),IND,India,2009,4.80859210783414,2,Real cost of borrowing after inflation
+FR.INR.RINR,Real interest rate (%),IND,India,2010,-1.98385922190105,2,Real cost of borrowing after inflation
+FR.INR.RINR,Real interest rate (%),IND,India,2011,1.31798086277381,2,Real cost of borrowing after inflation
+FR.INR.RINR,Real interest rate (%),IND,India,2012,2.47352048879141,2,Real cost of borrowing after inflation
+FR.INR.RINR,Real interest rate (%),IND,India,2013,3.8659928626783,2,Real cost of borrowing after inflation
+FR.INR.RINR,Real interest rate (%),IND,India,2014,6.6951760905166,2,Real cost of borrowing after inflation
+FR.INR.RINR,Real interest rate (%),IND,India,2015,7.55648841350514,2,Real cost of borrowing after inflation
+FR.INR.RINR,Real interest rate (%),IND,India,2016,6.23271141480041,2,Real cost of borrowing after inflation
+FR.INR.RINR,Real interest rate (%),IND,India,2017,5.3276088624176,2,Real cost of borrowing after inflation
+FR.INR.RINR,Real interest rate (%),IND,India,2018,5.36166638952418,2,Real cost of borrowing after inflation
+FR.INR.RINR,Real interest rate (%),IND,India,2019,6.8948754272989,2,Real cost of borrowing after inflation
+FR.INR.RINR,Real interest rate (%),IND,India,2020,4.13599957785852,2,Real cost of borrowing after inflation
+FR.INR.RINR,Real interest rate (%),IND,India,2021,0.316945144201484,2,Real cost of borrowing after inflation
+FR.INR.RINR,Real interest rate (%),IND,India,2022,5.55501946152238,2,Real cost of borrowing after inflation
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2000,28.3395511575183,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2001,28.6194154254102,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2002,32.3064890735537,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2003,31.6262656186491,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2004,36.1918038545968,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2005,40.0679804780573,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2006,43.6277524334268,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2007,45.6277647457138,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2008,49.559366687116,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2009,48.1244479112046,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2010,50.5553749785224,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2011,51.2892331325447,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2012,51.8885076473464,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2013,52.385709516972,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2014,51.8821873589628,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2015,51.8675240772049,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2016,38.2036507912231,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2017,38.1707138624147,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2018,38.8975254010362,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2019,38.73794497616,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2020,40.7867848551821,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2021,36.8920885102897,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2022,38.1859763563586,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2023,40.8940758962905,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2024,41.6079694330612,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),IND,India,2025,44.0305399373406,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2000,134.392550044026,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2001,123.445640192674,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2002,120.594691595221,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2003,124.390790260395,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2004,124.267075276483,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2005,125.150425231735,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2006,127.745158887115,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2007,127.956411543975,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2008,119.919553967254,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2009,124.51663776954,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2010,119.23276393985,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2011,114.621497609432,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2012,115.433504730309,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2013,117.516375313817,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2014,118.839655657265,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2015,122.994358900377,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2016,124.449416977892,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2017,125.713268789407,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2018,125.012756531003,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2019,129.506559164295,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2020,144.918056284602,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2021,141.862468786064,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2022,134.526252816634,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2023,135.460371946556,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),WLD,World,2024,140.253892198886,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2000,25.7875923620368,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2001,26.3238363641604,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2002,27.8037092805952,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2003,27.2212726055655,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2004,29.1251390596077,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2005,30.6340361963804,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2006,32.1665151678576,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2007,34.8698203183253,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2008,35.8570512928692,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2009,35.8428221265706,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2010,37.6385146903574,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2011,38.1447106612633,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2012,37.6665424676364,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2013,37.5077366107408,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2014,38.6409686868519,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2015,39.1139513100961,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2016,34.0958879653489,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2017,33.9838110358994,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2018,33.371489097089,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2019,32.2139344194072,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2020,34.4236887542667,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2021,32.9916309039761,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2022,33.4780107642234,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2023,35.8943649699207,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2024,37.9575534090242,2,How much bank credit reaches private businesses
+FS.AST.PRVT.GD.ZS,Domestic credit to private sector (% of GDP),XN,Lower middle income,2025,38.6758452361481,2,How much bank credit reaches private businesses
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",IND,India,2006,0.0682102126123069,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",IND,India,2007,0.0844845093518446,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",IND,India,2008,0.0924745812134172,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",IND,India,2009,0.0783613244963438,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",IND,India,2010,0.10935724778756,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",IND,India,2011,0.120470020503885,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",IND,India,2012,0.124998838269203,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",IND,India,2013,0.109244102076078,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",IND,India,2014,0.0815573280531527,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",IND,India,2015,0.0924307166878626,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",IND,India,2016,0.105695429946563,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",IND,India,2017,0.119193763325274,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",IND,India,2018,0.128604456004592,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",IND,India,2019,0.138260477700602,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",IND,India,2020,0.150569050117577,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",IND,India,2021,0.175451990727669,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",IND,India,2022,0.179090895925158,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",IND,India,2023,0.168801445069588,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",IND,India,2024,0.175472445027455,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",WLD,World,2008,2.04659824126138,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",WLD,World,2009,2.15489718134618,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",WLD,World,2010,2.40994589954596,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",WLD,World,2011,2.49199631393287,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",WLD,World,2012,2.56491742835124,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",WLD,World,2013,2.74971002421942,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",WLD,World,2014,3.64451487010691,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",WLD,World,2015,4.04483000049952,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",WLD,World,2016,4.46682979611767,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",WLD,World,2017,4.2484482493228,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",WLD,World,2018,4.29759222402917,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",WLD,World,2019,4.19530460190013,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",WLD,World,2020,4.3475807289832,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",WLD,World,2021,5.62646643018246,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",WLD,World,2022,4.89019136401175,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",WLD,World,2023,6.12216505866259,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",WLD,World,2024,5.1512373766664,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",XN,Lower middle income,2006,0.138900526020921,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",XN,Lower middle income,2007,0.204061582573298,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",XN,Lower middle income,2008,0.233143615755759,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",XN,Lower middle income,2009,0.194418532871352,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",XN,Lower middle income,2010,0.21687870974984,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",XN,Lower middle income,2011,0.23584860806893,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",XN,Lower middle income,2012,0.247496355639024,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",XN,Lower middle income,2013,0.247894105196739,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",XN,Lower middle income,2014,0.239498123732266,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",XN,Lower middle income,2015,0.255371202961624,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",XN,Lower middle income,2016,0.282804946897801,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",XN,Lower middle income,2017,0.323974700082598,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",XN,Lower middle income,2018,0.37257942382809,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",XN,Lower middle income,2019,0.409423539361064,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",XN,Lower middle income,2020,0.421526900130833,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",XN,Lower middle income,2021,0.478313839317055,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",XN,Lower middle income,2022,0.518589597974301,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",XN,Lower middle income,2023,0.5098036747613,2,How common new company registrations are
+IC.BUS.NDNS.ZS,"New business density (new registrations per 1,000 people ages 15-64)",XN,Lower middle income,2024,0.497539860856769,2,How common new company registrations are
+IC.BUS.NREG,New businesses registered (number),IND,India,2006,49721,2,Number of new companies registered
+IC.BUS.NREG,New businesses registered (number),IND,India,2007,62919,2,Number of new companies registered
+IC.BUS.NREG,New businesses registered (number),IND,India,2008,70303,2,Number of new companies registered
+IC.BUS.NREG,New businesses registered (number),IND,India,2009,60813,2,Number of new companies registered
+IC.BUS.NREG,New businesses registered (number),IND,India,2010,86645,2,Number of new companies registered
+IC.BUS.NREG,New businesses registered (number),IND,India,2011,97405,2,Number of new companies registered
+IC.BUS.NREG,New businesses registered (number),IND,India,2012,103078,2,Number of new companies registered
+IC.BUS.NREG,New businesses registered (number),IND,India,2013,91841,2,Number of new companies registered
+IC.BUS.NREG,New businesses registered (number),IND,India,2014,69841,2,Number of new companies registered
+IC.BUS.NREG,New businesses registered (number),IND,India,2015,80546,2,Number of new companies registered
+IC.BUS.NREG,New businesses registered (number),IND,India,2016,93714,2,Number of new companies registered
+IC.BUS.NREG,New businesses registered (number),IND,India,2017,107492,2,Number of new companies registered
+IC.BUS.NREG,New businesses registered (number),IND,India,2018,117834,2,Number of new companies registered
+IC.BUS.NREG,New businesses registered (number),IND,India,2019,128565,2,Number of new companies registered
+IC.BUS.NREG,New businesses registered (number),IND,India,2020,142000,2,Number of new companies registered
+IC.BUS.NREG,New businesses registered (number),IND,India,2021,167606,2,Number of new companies registered
+IC.BUS.NREG,New businesses registered (number),IND,India,2022,173114,2,Number of new companies registered
+IC.BUS.NREG,New businesses registered (number),IND,India,2023,165120,2,Number of new companies registered
+IC.BUS.NREG,New businesses registered (number),IND,India,2024,173712,2,Number of new companies registered
+IC.FRM.FIN.FIN10,Value of collateral needed for a loan (% of the loan amount),IND,India,2014,255.1,13,"Collateral banks ask for, as a share of the loan"
+IC.FRM.FIN.FIN11,Proportion of loans requiring collateral (%),IND,India,2014,84.7,13,Share of loans that need collateral
+IC.FRM.FIN.FIN13,Percent of firms using banks to finance working capital,IND,India,2014,36.4,13,Firms that use banks for working capital
+IC.FRM.FIN.FIN14,Percent of firms with a bank loan/line of credit,IND,India,2014,21.3,13,Firms with a bank loan or credit line
+IC.FRM.FIN.FIN16,Percent of firms identifying access to finance as a major constraint,IND,India,2014,15.1,13,Firms that call access to finance a major constraint
+IC.FRM.FIN.FIN21,Percent of firms whose recent loan application was rejected,IND,India,2014,12.9,13,Firms whose last loan application was rejected
+IC.FRM.INFOR.INFOR1,Percent of firms competing against unregistered or informal firms,IND,India,2014,50.1,13,Firms competing against unregistered sellers
+IC.REG.COST.PC.MA.ZS,Starting a business: Cost - Men (% of income per capita),IND,India,2013,41.5,1,"Cost to register a business, as a share of income"
+IC.REG.COST.PC.MA.ZS,Starting a business: Cost - Men (% of income per capita),IND,India,2014,16.4,1,"Cost to register a business, as a share of income"
+IC.REG.COST.PC.MA.ZS,Starting a business: Cost - Men (% of income per capita),IND,India,2015,14.5,1,"Cost to register a business, as a share of income"
+IC.REG.COST.PC.MA.ZS,Starting a business: Cost - Men (% of income per capita),IND,India,2016,14,1,"Cost to register a business, as a share of income"
+IC.REG.COST.PC.MA.ZS,Starting a business: Cost - Men (% of income per capita),IND,India,2017,15,1,"Cost to register a business, as a share of income"
+IC.REG.COST.PC.MA.ZS,Starting a business: Cost - Men (% of income per capita),IND,India,2018,14.4,1,"Cost to register a business, as a share of income"
+IC.REG.COST.PC.MA.ZS,Starting a business: Cost - Men (% of income per capita),IND,India,2019,7.2,1,"Cost to register a business, as a share of income"
+IC.REG.DURS.MA.DY,Starting a business: Time - Men (days),IND,India,2013,32.65,1,Days needed to register a business
+IC.REG.DURS.MA.DY,Starting a business: Time - Men (days),IND,India,2014,35,1,Days needed to register a business
+IC.REG.DURS.MA.DY,Starting a business: Time - Men (days),IND,India,2015,30,1,Days needed to register a business
+IC.REG.DURS.MA.DY,Starting a business: Time - Men (days),IND,India,2016,28.47,1,Days needed to register a business
+IC.REG.DURS.MA.DY,Starting a business: Time - Men (days),IND,India,2017,29.765,1,Days needed to register a business
+IC.REG.DURS.MA.DY,Starting a business: Time - Men (days),IND,India,2018,16.47,1,Days needed to register a business
+IC.REG.DURS.MA.DY,Starting a business: Time - Men (days),IND,India,2019,17.47,1,Days needed to register a business
+IC.REG.PROC.MA.NO,Starting a business: Procedures required - Men (number),IND,India,2013,14.47,1,Number of steps to register a business
+IC.REG.PROC.MA.NO,Starting a business: Procedures required - Men (number),IND,India,2014,14.94,1,Number of steps to register a business
+IC.REG.PROC.MA.NO,Starting a business: Procedures required - Men (number),IND,India,2015,13.94,1,Number of steps to register a business
+IC.REG.PROC.MA.NO,Starting a business: Procedures required - Men (number),IND,India,2016,13.94,1,Number of steps to register a business
+IC.REG.PROC.MA.NO,Starting a business: Procedures required - Men (number),IND,India,2017,12.47,1,Number of steps to register a business
+IC.REG.PROC.MA.NO,Starting a business: Procedures required - Men (number),IND,India,2018,10,1,Number of steps to register a business
+IC.REG.PROC.MA.NO,Starting a business: Procedures required - Men (number),IND,India,2019,10,1,Number of steps to register a business
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2000,1.90763005843495,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2001,2.88134658113091,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2002,1.94070548523048,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2003,6.00579964269848,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2004,6.09996522556324,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2005,6.17702892470105,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2006,6.38367720990838,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2007,6.05160013553237,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2008,1.61413451730577,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2009,6.31340985810947,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2010,6.93079780360446,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2011,3.76074153231241,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2012,4.01726735834531,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2013,4.97769997299568,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2014,6.06398074170735,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2015,6.71566734636781,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2016,6.97394690926852,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2017,5.5611850346496,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2018,5.29211971912275,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2019,2.79675759966057,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2020,-6.69047102834244,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2021,8.79093447675136,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2022,6.76238601728318,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2023,6.26741791597422,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2024,6.14957446128288,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),IND,India,2025,6.6165688365585,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2000,3.15082603447338,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2001,0.670395205599306,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2002,0.985885119675103,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2003,1.75253959436247,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2004,3.1594456277661,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2005,2.74475812980728,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2006,3.16918546984515,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2007,3.12254724762356,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2008,0.805663557268119,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2009,-2.56117125930915,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2010,3.25642647375308,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2011,2.06283093193251,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2012,1.46205987690975,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2013,1.6304618592754,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2014,1.93208205944484,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2015,1.91380814649989,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2016,1.59998167249861,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2017,2.28400839991727,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2018,2.18116646269758,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2019,1.6108457911462,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2020,-3.83462307658574,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2021,5.60163318303573,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2022,2.546792558048,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2023,1.91059962837383,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2024,1.91442962168207,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),WLD,World,2025,1.98760853536291,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2000,1.90033072604059,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2001,2.3002644329335,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2002,1.87764140826587,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2003,3.43957738789106,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2004,5.50989583446047,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2005,4.94967795962961,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2006,5.27733489682809,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2007,5.07154476441146,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2008,2.72998035109953,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2009,4.1553172783819,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2010,4.72954757678959,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2011,2.90528136123025,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2012,3.30567258813539,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2013,3.81982808278913,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2014,4.1222060780561,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2015,3.95084742578062,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2016,3.4516022605291,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2017,3.29774162959093,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2018,3.45419308120363,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2019,2.0094560925078,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2020,-5.501062831688,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2021,5.44455962162344,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2022,4.95053596702621,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2023,3.92410899722807,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2024,4.013640706404,2,"Income growth, context for demand"
+NY.GDP.PCAP.KD.ZG,GDP per capita growth (annual %),XN,Lower middle income,2025,4.59818922400082,2,"Income growth, context for demand"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2000,20012.3565224494,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2001,21293.0512233027,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2002,22557.6068468562,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2003,24819.2575280371,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2004,27851.9415646374,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2005,31229.6060116144,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2006,35991.738105202,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2007,40969.5834388522,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2008,45377.0086872283,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2009,51638.3412591912,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2010,60738.054532186,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2011,68659.4781042526,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2012,76854.9782511421,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2013,85610.3191792489,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2014,93886.6384551829,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2015,102498.823099949,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2016,113213.534765209,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2017,124334.481013967,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2018,136014.408714363,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2019,143340.8543525,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2020,139648.948481646,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2021,164895.530040952,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2022,180629.303609727,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2023,198682.410841471,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2024,216398.312392309,2,"Income per person in rupees, to convert cost shares"
+NY.GNP.PCAP.CN,GNI per capita (current LCU),IND,India,2025,233055.231464926,2,"Income per person in rupees, to convert cost shares"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2000,20.198,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2001,20.422,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2002,20.761,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2003,20.855,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2004,20.988,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2005,21.117,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2006,21.472,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2007,21.863,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2008,22.417,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2009,22.862,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2010,23.299,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2011,23.641,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2012,24.135,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2013,24.473,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2014,24.709,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2015,24.959,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2016,25.23,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2017,25.591,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2018,26.003,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2019,22.947,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2020,24.666,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2021,20.824,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2022,17.732,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2023,15.595,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2024,15.746,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",IND,India,2025,16.022,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2000,14.2682616657993,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2001,14.4830004743278,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2002,14.876661595922,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2003,14.995463485806,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2004,14.8408952462335,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2005,14.8824061317392,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2006,14.5069824758513,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2007,14.1529769840747,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2008,14.339235172749,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2009,15.28447392751,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2010,15.2286894922308,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2011,15.3146252671929,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2012,15.68054550259,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2013,15.6899488015111,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2014,15.6023784958835,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2015,15.9581936160728,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2016,16.0427725255435,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2017,16.0757983494017,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2018,15.890421758859,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2019,15.2544661886231,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2020,17.0991735842793,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2021,15.6616465793776,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2022,14.1343394449522,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2023,13.3668987909156,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2024,13.3003079843003,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",WLD,World,2025,13.4088192694713,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2000,15.7632618736648,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2001,15.8534080561309,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2002,15.9164434148646,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2003,15.9682484817628,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2004,15.9800800535394,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2005,16.1046233960096,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2006,16.0585988113186,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2007,15.9976556374574,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2008,16.3637235051183,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2009,16.6545419486197,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2010,16.7584008894415,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2011,17.208746030354,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2012,18.1151151771755,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2013,18.1531654732887,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2014,18.0535659532385,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2015,18.5572849075231,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2016,18.5505710982847,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2017,18.9449381195814,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2018,18.9987760903235,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2019,17.3980784258739,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2020,18.8125841191499,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2021,16.6148090479027,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2022,14.2748144448784,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2023,12.8416383454693,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2024,12.9512292424615,2,"Youth unemployment, context for student founders"
+SL.UEM.1524.ZS,"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",XN,Lower middle income,2025,13.1357890141802,2,"Youth unemployment, context for student founders"
